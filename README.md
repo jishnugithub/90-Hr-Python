@@ -12,11 +12,11 @@ day 1:
 * Comparisons and Boolean logic
 
 day 2:
-Comparisons and Boolean logic
-Even or odd
-Largest of three
-Leap year
-Explain it aloud(how elif chain differs from separate if statements.)
-Sign of a number
-Grade calculator
-Small calculator
+* Comparisons and Boolean logic
+* Even or odd
+* Largest of three
+* Leap year
+* Explain it aloud(how elif chain differs from separate if statements.)
+* Sign of a number
+* Grade calculator
+* Small calculator
