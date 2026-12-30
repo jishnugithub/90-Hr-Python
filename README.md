@@ -6,8 +6,7 @@ day 1:
 * Add two numbers
 * Simple interest
 * Celsius to Fahrenheit
-* Explain it aloud
-* **Optional practice**
+* Explain it aloud(Why does input return text? Demonstrate the difference between adding numbers and joining strings.)
 * Circle area 
 * Marks and percentage 
 * Comparisons and Boolean logic
